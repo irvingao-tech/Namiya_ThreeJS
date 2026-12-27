@@ -1,0 +1,41 @@
+{
+  "measuredAt": "2026-12-27T02:29:26.146Z",
+  "environment": {
+    "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+    "headless": true,
+    "viewport": "1920×1080",
+    "deviceScaleFactor": 1,
+    "platform": "win32",
+    "node": "v24.16.0",
+    "webglVendor": "Google Inc. (NVIDIA)",
+    "webglRenderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4060 Ti (0x00002803) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "hardwareConcurrency": 24,
+    "deviceMemory": 32
+  },
+  "quality": "high",
+  "resolvedQuality": "high",
+  "measurement": {
+    "seconds": 5.00470000000596,
+    "frames": 826,
+    "fps": 165.04485783343983,
+    "avgFrameMs": 6.058958837779613,
+    "p95FrameMs": 6.199999999999818
+  },
+  "render": {
+    "drawCalls": 366,
+    "triangles": 107478,
+    "geometries": 354,
+    "textures": 28,
+    "programs": 28,
+    "meshCount": 406,
+    "objectCount": 532
+  },
+  "memory": {
+    "usedJSHeapSize": 40206017,
+    "totalJSHeapSize": 66851289
+  },
+  "notes": [
+    "数据来自本机 Playwright 驱动的无头 Chrome 真实运行，不是预设目标值。",
+    "移动端真实设备与 Safari/Firefox 未在本环境测试；移动端仅以 390×844 触控仿真验证布局、低画质与手势。"
+  ]
+}

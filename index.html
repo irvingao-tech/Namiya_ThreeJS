@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#0b1220" />
+    <meta
+      name="description"
+      content="《解忧杂货铺》Three.js 3D 微缩景观：四季、昼夜、天气与实时交互。"
+    />
+    <title>解忧杂货铺 · 四季微缩景观</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23e2b13a'/%3E%3Ccircle cx='32' cy='32' r='21' fill='none' stroke='%23a72f20' stroke-width='5'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-size='30' font-family='serif' font-weight='700' fill='%23a72f20'%3E浪%3C/text%3E%3C/svg%3E" />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="scene" aria-label="解忧杂货铺微缩景观，可拖动旋转与缩放"></canvas>
+      <div id="vignette" aria-hidden="true"></div>
+
+      <div id="loading" class="loading" role="status" aria-live="polite">
+        <div class="loading-card">
+          <span class="loading-seal" aria-hidden="true">浪</span>
+          <div>
+            <p class="loading-title">正在点亮杂货铺</p>
+            <p class="loading-sub" id="loading-sub">生火、挂灯、摆好糖果罐…</p>
+          </div>
+        </div>
+      </div>
+
+      <button id="ui-restore" class="ui-restore" type="button" hidden aria-label="显示控制界面">
+        <span class="restore-dot" aria-hidden="true"></span>
+        显示界面
+        <kbd>H</kbd>
+      </button>
+
+      <div id="music-controls">
+      <button id="music-toggle" class="music-toggle" type="button" aria-pressed="false" aria-label="播放背景音乐">
+        <span aria-hidden="true">♫</span><span class="music-label">播放音乐</span>
+      </button>
+
+      <input id="music-volume" type="range" min="0" max="100" value="72" aria-label="背景音乐音量" />
+      <output for="music-volume" id="music-level">72%</output>
+      </div>
+      <div id="ui-root"></div>
+    </div>
+
+    <noscript>
+      <p style="position: fixed; inset: 0; display: grid; place-items: center; margin: 0; background: #101722; color: #f4ead7; font-family: sans-serif">
+        需要启用 JavaScript 才能查看《解忧杂货铺》三维微缩景观。
+      </p>
+    </noscript>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

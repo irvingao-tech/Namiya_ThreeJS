@@ -1,0 +1,27 @@
+{
+  "name": "namiya-jieyou-zahuo-threejs",
+  "private": true,
+  "version": "1.0.0",
+  "description": "《解忧杂货铺》四季昼夜 Three.js 微缩景观",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5173",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "typecheck": "tsc --noEmit",
+    "test:e2e": "npm run build && node scripts/verify.cjs",
+    "test:long": "npm run build && node scripts/long_run.cjs",
+    "capture": "npm run build && node scripts/capture.cjs",
+    "verify": "npm run test:e2e"
+  },
+  "dependencies": {
+    "@fontsource/noto-sans-jp": "6.0.0",
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "@types/three": "0.188.0",
+    "playwright-core": "1.66.1",
+    "typescript": "5.9.3",
+    "vite": "7.3.8"
+  }
+}

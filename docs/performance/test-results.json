@@ -1,0 +1,370 @@
+{
+  "passed": [
+    {
+      "name": "首屏加载：无控制台错误/警告、无失败请求",
+      "detail": "5 个请求全部成功"
+    },
+    {
+      "name": "初始状态为春季 10:00、暂停、联合播放模式、1×",
+      "detail": "spring 10:00 both playing=false"
+    },
+    {
+      "name": "日文字体加载成功且招牌所需字符可渲染",
+      "detail": "ナミヤ雑貨店 浪 日用品 贈答品 文房具 荒物"
+    },
+    {
+      "name": "默认透视机位：右前 30°、俯视 22°、FOV 36°、相对缩放 1",
+      "detail": {
+        "viewMode": "default",
+        "projection": "perspective",
+        "azimuthDeg": 29.999999999999993,
+        "elevationDeg": 21.999999999999996,
+        "polarDeg": 68,
+        "zoom": 0.9999999999999999,
+        "fov": 36,
+        "aspect": 1.6,
+        "distance": 28.165727073223028,
+        "target": [
+          0,
+          4.7750002291798594,
+          0.2
+        ],
+        "position": [
+          13.05740369721352,
+          15.326067299162263,
+          22.816086618511527
+        ],
+        "controlsEnabled": true,
+        "safeBottom": 241.5,
+        "viewOffset": {
+          "x": -34.05719095803158,
+          "y": 198.50674253823672
+        },
+        "defaultDistance": 28.165727073223024
+      }
+    },
+    {
+      "name": "圆形街区底座：圆柱切片、所有地面分区裁切在圆内、矩形雪面被圆形遮罩",
+      "detail": {
+        "found": {
+          "asphalt-road": true,
+          "sidewalk-front": true,
+          "curb": true,
+          "alley-right": true,
+          "left-path": true,
+          "garden-soil": true,
+          "backyard": true,
+          "base-slab": true
+        },
+        "groundMaxR": 6.540000297117281,
+        "groundCount": 732,
+        "snowMasked": 6,
+        "snowOverlayCount": 6,
+        "baseType": "CylinderGeometry",
+        "diameterX": 13.199999809265137,
+        "diameterZ": 13.199999809265137
+      }
+    },
+    {
+      "name": "控制栏初始文案与控制项齐全",
+      "detail": "季节 4 / 模式 3 / 倍速 4 / 快捷 4"
+    },
+    {
+      "name": "播放/暂停/继续：联合播放按实际秒数推进，暂停冻结并保留环境微动画",
+      "detail": {
+        "expectedTime": 126.83519999998771,
+        "actualTime": 126.83519999998771,
+        "elapsed": 1.213
+      }
+    },
+    {
+      "name": "倍速 0.5×/2×/4× 可切换且 4× 约为 1× 的四倍进度",
+      "detail": {
+        "oneX": 19.492800000004536,
+        "fourX": 77.3855999999937,
+        "ratio": 3.9699581383883125
+      }
+    },
+    {
+      "name": "联合播放中手动改时间：只暂停昼夜，模式变为四季循环，季节继续推进",
+      "detail": {
+        "mode": "season",
+        "time": "14:00",
+        "seasonAdvance": 0.061406666666663945
+      }
+    },
+    {
+      "name": "联合播放中手动选季节：只暂停季节，模式变为昼夜循环，2 秒平滑过渡",
+      "detail": {
+        "mode": "day",
+        "timeAdvanced": 17.59920000000875
+      }
+    },
+    {
+      "name": "昼夜循环中手动改时间：暂停播放；手动改季节：只换季，昼夜继续",
+      "detail": {
+        "mode": "day",
+        "playing": true
+      }
+    },
+    {
+      "name": "四季循环中手动选季节：暂停播放；手动改时间：季节继续循环",
+      "detail": {
+        "mode": "season",
+        "time": "18:30"
+      }
+    },
+    {
+      "name": "快速连续点击四季：权重始终归一、无 NaN、最终稳定到目标季节",
+      "detail": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "时间滑杆 00:00–23:59 与四个快捷时刻",
+      "detail": "00:00 / 23:59 / 06:00 / 12:00 / 18:30 / 22:00"
+    },
+    {
+      "name": "调节每昼夜/每季时长、环境动态开关与画质",
+      "detail": {
+        "dayDuration": 60,
+        "seasonDuration": 15,
+        "resolved": "high"
+      }
+    },
+    {
+      "name": "24 小时光照曲线：控制点、依次亮灯、夜间由冷蓝月光主导且跨午夜连续",
+      "detail": {
+        "maxJumpKey": "0.2648",
+        "maxJumpNight": "0.1031",
+        "maxJumpLight": "0.2131"
+      }
+    },
+    {
+      "name": "白天路灯真正熄灭：灯泡自发光/路灯聚光/暖色辉光/地面光斑全为 0，夜间恢复",
+      "detail": {
+        "dayEmission": 0,
+        "nightEmission": 3.8,
+        "nightSpot": 95
+      }
+    },
+    {
+      "name": "昼夜循环：固定季节，24 小时按实际时长推进并跨午夜回绕",
+      "detail": "23:58 → 10:32"
+    },
+    {
+      "name": "从当前时间、季节与进度继续播放：不强制跳回春季或午夜",
+      "detail": {
+        "from": "秋 15:20",
+        "resumed": "18:08",
+        "phaseDelta": 0.055558333333340926
+      }
+    },
+    {
+      "name": "四季循环：速度 4×、每季 5 秒，连续运行两个完整四季循环并采样过渡平滑性",
+      "detail": {
+        "idxSeq": [
+          0,
+          1,
+          2,
+          3,
+          0,
+          1,
+          2,
+          3,
+          0
+        ],
+        "samples": 115,
+        "mixedSamples": 67,
+        "maxStep": 0.181
+      }
+    },
+    {
+      "name": "四季循环：暂停冻结季节进度，继续时从原进度恢复",
+      "detail": {
+        "phaseAtPause": 0.11591249999999853,
+        "phaseAfterResume": 0.18031250000000387
+      }
+    },
+    {
+      "name": "联合播放：每季一昼夜（短时长）连续两个完整四季循环，资源/对象数稳定",
+      "detail": {
+        "idxSeq": [
+          0,
+          1,
+          2,
+          3,
+          0,
+          1,
+          2,
+          3,
+          0
+        ],
+        "wraps": 8,
+        "warmupGeometry": "354 → 379",
+        "stableGeometry": "379 → 379",
+        "stableTextures": "40 → 40",
+        "objects": "532 → 532"
+      }
+    },
+    {
+      "name": "页面切到后台暂停计时，返回后从原进度继续（覆写 document.hidden 等价模拟）",
+      "detail": {
+        "simulatedHiddenMs": 1850,
+        "deltaWhileHidden": 0,
+        "resumedDelta": 16
+      }
+    },
+    {
+      "name": "季节天气：夏夜阵雨→雨歇萤火虫→再下雨；冬季降雪；关闭环境动态冻结发射",
+      "detail": {
+        "summerRain": true,
+        "firefliesAfterRain": true,
+        "winterSnow": true
+      }
+    },
+    {
+      "name": "鼠标左键旋转、滚轮缩放与俯仰/缩放范围限制",
+      "detail": {
+        "az0": 29.999999999999993,
+        "az1": -14.061261984167402,
+        "polarRange": [
+          84,
+          25.999999999999993
+        ],
+        "zoomRange": [
+          2.426253085017161,
+          0.7
+        ]
+      }
+    },
+    {
+      "name": "操作界面不会同时旋转模型；复位视角、隐藏界面与可见恢复入口",
+      "detail": {
+        "resetAz": 29.999999999999993,
+        "collapsedH": 67,
+        "expandedH": 215.5
+      }
+    },
+    {
+      "name": "窗口缩放：相机宽高比与界面自适应，无横向溢出",
+      "detail": {
+        "innerW": 1100,
+        "innerH": 760,
+        "scrollW": 1100,
+        "canvasW": 1100,
+        "canvasH": 760,
+        "bar": {
+          "l": 14,
+          "r": 1086,
+          "t": 530.5,
+          "b": 746,
+          "w": 1072
+        },
+        "cameraAspect": 1.4473684210526316,
+        "cameraFov": 36,
+        "cameraProjection": "perspective"
+      }
+    },
+    {
+      "name": "净空检查：屋顶雪毯完整覆盖且高于立边/脊盖/博风板、山墙压低、植被不穿墙",
+      "detail": {
+        "branchMaxX": -4.022,
+        "treeLeafEdge": -4.03,
+        "rightBushEdge": 3.772,
+        "leftBushEdge": -4.522,
+        "snowCoverZ": [
+          -4.55,
+          4.71
+        ],
+        "snowMinNormal": 0.029,
+        "snowNearRidgeNormal": 0.149,
+        "gableClearance": 0.16,
+        "groundLeaves": 240
+      }
+    },
+    {
+      "name": "移动端（390×844，触摸）：自动低画质、折叠布局、触摸旋转与双指捏合缩放",
+      "detail": {
+        "resolvedQuality": "low",
+        "collapsedInitially": true,
+        "azChange": -20.880928594690218,
+        "zoomChange": 0.9952992459152098
+      }
+    },
+    {
+      "name": "白盒接口：正视图/右侧视图禁用轨道控制，关闭后恢复默认交互",
+      "detail": {
+        "whiteMats": 406,
+        "meshes": 406,
+        "weatherVisible": false,
+        "decorVisible": false
+      }
+    },
+    {
+      "name": "性能实测：1920×1080 高画质稳态帧率与绘制统计",
+      "detail": {
+        "fps": 165.04,
+        "avgFrameMs": 6.06,
+        "p95FrameMs": 6.2,
+        "webglRenderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4060 Ti (0x00002803) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "drawCalls": 366,
+        "triangles": 107478
+      }
+    },
+    {
+      "name": "全流程无控制台错误、资源失败或未处理异常",
+      "detail": {
+        "requests": 80
+      }
+    }
+  ],
+  "failed": [],
+  "diagnostics": [],
+  "performance": {
+    "fps": 165.04485783343983,
+    "frames": 826,
+    "totalSeconds": 5.00470000000596,
+    "avgFrameMs": 6.058958837779613,
+    "p95FrameMs": 6.199999999999818,
+    "stats": {
+      "fps": 164.76668043956442,
+      "frameCount": 1229,
+      "averageFrameMs": 6.123117509872768,
+      "drawCalls": 366,
+      "triangles": 107478,
+      "points": 0,
+      "lines": 0,
+      "geometries": 354,
+      "textures": 28,
+      "programs": 28,
+      "pixelRatio": 1,
+      "width": 1920,
+      "height": 1080,
+      "dpr": 1,
+      "quality": "high",
+      "resolvedQuality": "high",
+      "webglVendor": "Google Inc. (NVIDIA)",
+      "webglRenderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4060 Ti (0x00002803) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "deviceMemory": 32,
+      "hardwareConcurrency": 24,
+      "sceneChildCount": 4,
+      "worldChildCount": 67,
+      "objectCount": 532,
+      "meshCount": 406,
+      "lightCount": 4,
+      "createdAt": 8047.20000000298
+    },
+    "memory": {
+      "usedJSHeapSize": 40206017,
+      "totalJSHeapSize": 66851289
+    },
+    "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+    "headless": true
+  },
+  "startedAt": "2026-12-27T02:27:47.311Z",
+  "finishedAt": "2026-12-27T02:29:26.146Z"
+}

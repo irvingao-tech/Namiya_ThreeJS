@@ -1,0 +1,51 @@
+{
+  "startedAt": "2026-12-27T02:35:07.458Z",
+  "settings": {
+    "mode": "both",
+    "dayDuration": 60,
+    "seasonDuration": 15,
+    "speed": 4,
+    "viewport": "1600×1000"
+  },
+  "checks": {
+    "seasonSequence": true,
+    "idxSeq": [
+      0,
+      1,
+      2,
+      3,
+      0,
+      1,
+      2,
+      3,
+      0
+    ],
+    "midnightWraps": 8,
+    "expectedMidnightWraps": 8,
+    "samples": 583,
+    "mixedWeightSamples": 40,
+    "allPlaying": true,
+    "objectsStable": true,
+    "geometryStableAfterWarmup": true,
+    "texturesStableAfterWarmup": true,
+    "before": {
+      "objects": 532,
+      "geometries": 354,
+      "textures": 28
+    },
+    "afterFirstYear": {
+      "objects": 532,
+      "geometries": 378,
+      "textures": 40
+    },
+    "afterSecondYear": {
+      "objects": 532,
+      "geometries": 379,
+      "textures": 40
+    },
+    "errors": 0
+  },
+  "pass": true,
+  "finishedAt": "2026-12-27T02:37:13.300Z",
+  "durationSeconds": 122.316
+}

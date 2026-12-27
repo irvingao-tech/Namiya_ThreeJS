@@ -1,0 +1,286 @@
+{
+  "generatedAt": "2026-12-27T02:29:54.236Z",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "deviceScaleFactor": 1,
+  "url": "http://127.0.0.1:4173/",
+  "note": "所有截图均由真实运行的 Three.js 场景通过 Playwright 截取；ui=0 仅隐藏界面，不替换或叠加参考图。",
+  "shots": [
+    {
+      "file": "docs\\screenshots\\spring-12-00.png",
+      "season": "spring",
+      "time": "12:00",
+      "state": {
+        "season": "spring",
+        "time": "12:00",
+        "weather": {
+          "time": 0.7634999999999995,
+          "rainAmount": 0,
+          "snowAmount": 0,
+          "wetness": 0,
+          "fireflies": 0,
+          "showerEnvelope": 1
+        },
+        "camera": {
+          "az": 29.999999999999996,
+          "el": 21.999999999999996,
+          "zoom": 1,
+          "viewMode": "default"
+        },
+        "weights": [
+          1,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "file": "docs\\screenshots\\spring-22-00.png",
+      "season": "spring",
+      "time": "22:00",
+      "state": {
+        "season": "spring",
+        "time": "22:00",
+        "weather": {
+          "time": 0.7575999999999994,
+          "rainAmount": 0,
+          "snowAmount": 0,
+          "wetness": 0,
+          "fireflies": 0,
+          "showerEnvelope": 1
+        },
+        "camera": {
+          "az": 29.999999999999996,
+          "el": 21.999999999999996,
+          "zoom": 1,
+          "viewMode": "default"
+        },
+        "weights": [
+          1,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "file": "docs\\screenshots\\summer-12-00.png",
+      "season": "summer",
+      "time": "12:00",
+      "state": {
+        "season": "summer",
+        "time": "12:00",
+        "weather": {
+          "time": 0.7636999999999996,
+          "rainAmount": 0,
+          "snowAmount": 0,
+          "wetness": 0,
+          "fireflies": 0,
+          "showerEnvelope": 1
+        },
+        "camera": {
+          "az": 29.999999999999996,
+          "el": 21.999999999999996,
+          "zoom": 1,
+          "viewMode": "default"
+        },
+        "weights": [
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "file": "docs\\screenshots\\summer-22-00.png",
+      "season": "summer",
+      "time": "22:00",
+      "state": {
+        "season": "summer",
+        "time": "22:00",
+        "weather": {
+          "time": 0.7636999999999998,
+          "rainAmount": 1,
+          "snowAmount": 0,
+          "wetness": 1,
+          "fireflies": 0,
+          "showerEnvelope": 1
+        },
+        "camera": {
+          "az": 29.999999999999996,
+          "el": 21.999999999999996,
+          "zoom": 1,
+          "viewMode": "default"
+        },
+        "weights": [
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "file": "docs\\screenshots\\autumn-12-00.png",
+      "season": "autumn",
+      "time": "12:00",
+      "state": {
+        "season": "autumn",
+        "time": "12:00",
+        "weather": {
+          "time": 0.7698,
+          "rainAmount": 0,
+          "snowAmount": 0,
+          "wetness": 0,
+          "fireflies": 0,
+          "showerEnvelope": 1
+        },
+        "camera": {
+          "az": 29.999999999999996,
+          "el": 21.999999999999996,
+          "zoom": 1,
+          "viewMode": "default"
+        },
+        "weights": [
+          0,
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "file": "docs\\screenshots\\autumn-22-00.png",
+      "season": "autumn",
+      "time": "22:00",
+      "state": {
+        "season": "autumn",
+        "time": "22:00",
+        "weather": {
+          "time": 0.7636000000000005,
+          "rainAmount": 0,
+          "snowAmount": 0,
+          "wetness": 0,
+          "fireflies": 0,
+          "showerEnvelope": 1
+        },
+        "camera": {
+          "az": 29.999999999999996,
+          "el": 21.999999999999996,
+          "zoom": 1,
+          "viewMode": "default"
+        },
+        "weights": [
+          0,
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "file": "docs\\screenshots\\winter-12-00.png",
+      "season": "winter",
+      "time": "12:00",
+      "state": {
+        "season": "winter",
+        "time": "12:00",
+        "weather": {
+          "time": 0.7574999999999998,
+          "rainAmount": 0,
+          "snowAmount": 0.42,
+          "wetness": 0,
+          "fireflies": 0,
+          "showerEnvelope": 1
+        },
+        "camera": {
+          "az": 29.999999999999996,
+          "el": 21.999999999999996,
+          "zoom": 1,
+          "viewMode": "default"
+        },
+        "weights": [
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "file": "docs\\screenshots\\winter-22-00.png",
+      "season": "winter",
+      "time": "22:00",
+      "state": {
+        "season": "winter",
+        "time": "22:00",
+        "weather": {
+          "time": 0.7515000000000002,
+          "rainAmount": 0,
+          "snowAmount": 1,
+          "wetness": 0,
+          "fireflies": 0,
+          "showerEnvelope": 1
+        },
+        "camera": {
+          "az": 29.999999999999996,
+          "el": 21.999999999999996,
+          "zoom": 1,
+          "viewMode": "default"
+        },
+        "weights": [
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "file": "docs\\screenshots\\summer-22-00-fireflies.png",
+      "season": "summer",
+      "time": "22:00",
+      "note": "dry phase / fireflies",
+      "state": {
+        "weather": {
+          "time": 25.909100000000013,
+          "rainAmount": 0,
+          "snowAmount": 0,
+          "wetness": 0.24,
+          "fireflies": 1,
+          "showerEnvelope": 0
+        }
+      }
+    },
+    {
+      "file": "docs\\screenshots\\whitebox-front.png",
+      "whitebox": "front",
+      "camera": {
+        "viewMode": "front",
+        "projection": "perspective",
+        "az": 0,
+        "el": 0,
+        "zoom": 1,
+        "fov": 12,
+        "distance": 58.657866545416255
+      }
+    },
+    {
+      "file": "docs\\screenshots\\whitebox-right.png",
+      "whitebox": "right",
+      "camera": {
+        "viewMode": "right",
+        "projection": "perspective",
+        "az": 90,
+        "el": 0,
+        "zoom": 1,
+        "fov": 12,
+        "distance": 57.50745206827014
+      }
+    }
+  ]
+}
