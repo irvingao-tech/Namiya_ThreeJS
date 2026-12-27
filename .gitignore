@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.npm-cache/
+.tmp/
+.vite/
+*.log
+docs/performance/tmp/
+/*.png
+/*.jpg
+docs/screenshots/_zz-*
